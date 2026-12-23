@@ -43,6 +43,7 @@
 /icon/Scale
 /icon/SetIntensity
 /icon/Shift
+/icon/Size
 /icon/SwapColor
 /icon/Turn
 /icon/Width
